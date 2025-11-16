@@ -1,0 +1,8 @@
+type Query {
+    project: Project
+}
+
+type Project {
+    id: ID!
+    title: String!
+}
