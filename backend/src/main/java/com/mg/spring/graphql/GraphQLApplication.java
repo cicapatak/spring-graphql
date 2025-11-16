@@ -1,0 +1,13 @@
+package com.mg.spring.graphql;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class GraphQLApplication {
+
+    static void main(String[] args) {
+        SpringApplication.run(GraphQLApplication.class, args);
+    }
+
+}
